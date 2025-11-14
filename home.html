@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to your account dashboard">
+  <title>Home - Smart Login</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container home-container">
+    <div class="card">
+      <h1 class="welcome-message" id="welcomeMessage">Welcome!</h1>
+      
+      <div class="user-info">
+        <p>You are logged in as:</p>
+        <p class="email" id="userEmail"></p>
+      </div>
+
+      <button 
+        type="button" 
+        class="btn btn-logout" 
+        id="logoutBtn"
+        aria-label="Logout from your account"
+      >
+        Logout
+      </button>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
+

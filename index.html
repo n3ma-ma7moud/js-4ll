@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Login - Authentication System">
+  <title>Smart Login</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <script>
+    // Redirect to login page
+    // Check if user is already logged in
+    const currentUser = sessionStorage.getItem('currentUser') || localStorage.getItem('rememberedUser');
+    
+    if (currentUser) {
+      window.location.href = 'home.html';
+    } else {
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>
+
